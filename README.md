@@ -86,9 +86,6 @@ See the Steam Workshop or GitHub [change notes](https://github.com/MrLuckyGamer/
 ## Support
 Before asking myself or the comments for support, please consider visiting our website https://prophuntenhanced.xyz/ or wiki https://wiki.prophuntenhanced.xyz/
 
-Gamemode is best played on the Chromium branch of Garry's Mod
-![Chromium](https://i.imgur.com/6YgiKsj.png)
-
 ## CREDITS
 This is my modified version of Wolvins Prophunt: Enhanced, due to Wolvins termination of the gamemode.
 
