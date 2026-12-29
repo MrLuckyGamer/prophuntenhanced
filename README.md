@@ -108,3 +108,8 @@ More Enhancements and native language options from Fafy
 Built in Optimisations and stuck logic by KO-pKAs3tnj5sU8e85yuXA
 
 And Major Enhancements updates and continued support from myself Lucky (again)
+
+## GIT Contributors
+<a href="https://github.com/MrLuckyGamer/prophuntenhanced/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=MrLuckyGamer/prophuntenhanced" alt="Contributors" />
+</a>
